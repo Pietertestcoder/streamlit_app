@@ -2,8 +2,8 @@ import streamlit as st
 import plotly.graph_objects as go
 from streamlit_plotly_events import plotly_events
 
-LABELS = ["Jan", "Feb", "Mrt", "Apr"]
-VALUES = [42, 57, 31, 68]
+LABELS = ["Jan", "Feb", "Mrt", "Apr", "May"]
+VALUES = [42, 57, 31, 68, 10]
 
 fig = go.Figure(go.Pie(labels = LABELS, values=VALUES))
 fig.update_layout(template="plotly")
